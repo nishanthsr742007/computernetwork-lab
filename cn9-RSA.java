@@ -27,7 +27,7 @@ public class RSA {
         BigInteger e = BigInteger.ZERO;
         BigInteger d = BigInteger.ZERO;
         boolean first = true;
-        for (BigInteger i = BigInteger.TWO;
+        for (BigInteger i = BigInteger.valueOf(2);
              i.compareTo(t) < 0;
              i = i.add(BigInteger.ONE)) {
             if (i.isProbablePrime(20) &&
